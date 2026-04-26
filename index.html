@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 Formas de Ganar Independencia Económica 2026 | Ebook Gratuito</title>
+  <meta name="description" content="Descarga gratis el ebook con el plan realista para ser financieramente libre en 2026. 5 formas probadas, plantillas, calculadoras y checklist incluidos.">
+  <style>
+    /* ===== RESET & BASE ===== */
+    * { margin:0; padding:0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1a1a2e; line-height: 1.7; background: #f8f9fa; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; }
+
+    /* ===== UTILIDADES ===== */
+    .container { max-width: 800px; margin:0 auto; padding:0 20px; }
+    .container-wide { max-width: 1100px; margin:0 auto; padding:0 20px; }
+    .btn { display: inline-block; padding: 16px 40px; border-radius: 8px; font-size: 18px; font-weight: 700; text-align: center; cursor: pointer; transition: all 0.3s ease; border: none; }
+    .btn-primary { background: #0f4c75; color: #fff; }
+    .btn-primary:hover { background: #1b6fa8; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(15,76,117,0.3); }
+    .btn-secondary { background: #3282b8; color: #fff; }
+    .btn-secondary:hover { background: #2a6f9e; transform: translateY(-2px); }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 50px; font-size: 13px; font-weight: 600; }
+    .badge-green { background: #d4edda; color: #155724; }
+    .badge-blue { background: #cce5ff; color: #004085; }
+    .badge-orange { background: #fff3cd; color: #856404; }
+    .section { padding: 80px 0; }
+    .section-light { background: #fff; }
+    .section-dark { background: #0f4c75; color: #fff; }
+    .section-gray { background: #f0f4f8; }
+    .text-center { text-align: center; }
+    .text-dark .section-dark h2, .text-dark .section-dark h3 { color: #fff; }
+    .highlight { color: #3282b8; font-weight: 700; }
+    .highlight-green { color: #2ecc71; font-weight: 700; }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, #0f4c75 0%, #1b6fa8 50%, #3282b8 100%);
+      color: #fff;
+      padding: 100px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 600px;
+      height: 600px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .hero h1 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      font-weight: 800;
+    }
+    .hero .subtitle {
+      font-size: 20px;
+      opacity: 0.9;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+    .hero .badges { margin-bottom: 30px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .hero .form-box {
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 500px;
+      margin-top: 40px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .hero .form-box h3 { font-size: 22px; margin-bottom: 8px; }
+    .hero .form-box p { font-size: 14px; opacity: 0.85; margin-bottom: 20px; }
+    .hero .form-box input {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+    .hero .form-box .btn { width: 100%; }
+    .hero .trust { font-size: 13px; opacity: 0.7; margin-top: 12px; }
+
+    /* ===== PAIN POINTS ===== */
+    .pain { padding: 80px 0; background: #fff; }
+    .pain h2 { font-size: 32px; text-align: center; margin-bottom: 12px; }
+    .pain .intro { text-align: center; font-size: 18px; color: #555; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .pain-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .pain-card {
+      background: #fff5f5;
+      border-left: 4px solid #e74c3c;
+      padding: 24px;
+      border-radius: 0 12px 12px 0;
+    }
+    .pain-card .icon { font-size: 28px; margin-bottom: 8px; }
+    .pain-card h4 { font-size: 16px; margin-bottom: 6px; color: #c0392b; }
+    .pain-card p { font-size: 14px; color: #666; }
+
+    /* ===== BENEFITS ===== */
+    .benefits { padding: 80px 0; background: #f0f4f8; }
+    .benefits h2 { font-size: 32px; text-align: center; margin-bottom: 12px; }
+    .benefits .intro { text-align: center; font-size: 18px; color: #555; margin-bottom: 50px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .benefit-item {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 30px;
+      align-items: flex-start;
+    }
+    .benefit-num {
+      background: #0f4c75;
+      color: #fff;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .benefit-text h4 { font-size: 18px; margin-bottom: 4px; }
+    .benefit-text p { font-size: 15px; color: #555; }
+
+    /* ===== CHAPTERS PREVIEW ===== */
+    .chapters { padding: 80px 0; background: #fff; }
+    .chapters h2 { font-size: 32px; text-align: center; margin-bottom: 12px; }
+    .chapters .intro { text-align: center; font-size: 18px; color: #555; margin-bottom: 50px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .chapter-card {
+      background: #f8f9fa;
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 20px;
+      border: 1px solid #e9ecef;
+      transition: all 0.3s ease;
+    }
+    .chapter-card:hover { border-color: #3282b8; box-shadow: 0 4px 20px rgba(50,130,184,0.1); }
+    .chapter-card .num { font-size: 14px; font-weight: 700; color: #3282b8; margin-bottom: 6px; }
+    .chapter-card h3 { font-size: 20px; margin-bottom: 8px; }
+    .chapter-card p { font-size: 14px; color: #666; }
+    .chapter-card ul { margin-top: 10px; padding-left: 20px; }
+    .chapter-card ul li { font-size: 14px; color: #555; margin-bottom: 4px; }
+
+    /* ===== WHO IS FOR ===== */
+    .who { padding: 80px 0; background: #0f4c75; color: #fff; }
+    .who h2 { font-size: 32px; text-align: center; margin-bottom: 40px; }
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+    .who-box { background: rgba(255,255,255,0.1); border-radius: 12px; padding: 30px; }
+    .who-box h3 { font-size: 20px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    .who-box ul { list-style: none; padding: 0; }
+    .who-box ul li { padding: 6px 0; font-size: 15px; opacity: 0.9; padding-left: 24px; position: relative; }
+    .who-box ul li::before { content: '✓'; position: absolute; left: 0; color: #2ecc71; font-weight: 700; }
+    .who-box.no ul li::before { content: '✗'; color: #e74c3c; }
+
+    /* ===== BONUSES ===== */
+    .bonuses { padding: 80px 0; background: #fff; }
+    .bonuses h2 { font-size: 32px; text-align: center; margin-bottom: 12px; }
+    .bonuses .intro { text-align: center; font-size: 18px; color: #555; margin-bottom: 50px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .bonus-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 24px;
+      padding: 20px;
+      background: #f0f7ff;
+      border-radius: 12px;
+      border: 1px solid #cce5ff;
+    }
+    .bonus-item .icon { font-size: 32px; }
+    .bonus-item h4 { font-size: 17px; margin-bottom: 4px; }
+    .bonus-item p { font-size: 14px; color: #555; }
+    .bonus-item .value { font-size: 13px; color: #e74c3c; font-weight: 600; text-decoration: line-through; margin-left: 8px; }
+    .bonus-item .value-free { font-size: 13px; color: #2ecc71; font-weight: 700; }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials { padding: 80px 0; background: #f0f4f8; }
+    .testimonials h2 { font-size: 32px; text-align: center; margin-bottom: 50px; }
+    .testimonial-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .testimonial-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+    }
+    .testimonial-card .stars { color: #f39c12; font-size: 18px; margin-bottom: 12px; }
+    .testimonial-card p { font-size: 15px; color: #444; font-style: italic; margin-bottom: 16px; line-height: 1.6; }
+    .testimonial-card .author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-card .avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: #3282b8; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 16px;
+      flex-shrink: 0;
+    }
+    .testimonial-card .name { font-weight: 700; font-size: 14px; }
+    .testimonial-card .role { font-size: 12px; color: #888; }
+
+    /* ===== AUTHOR ===== */
+    .author { padding: 80px 0; background: #fff; }
+    .author-box {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .author-img {
+      width: 120px; height: 120px; border-radius: 50%;
+      background: linear-gradient(135deg, #0f4c75, #3282b8);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 48px; font-weight: 800;
+      flex-shrink: 0;
+    }
+    .author-text h3 { font-size: 22px; margin-bottom: 6px; }
+    .author-text p { font-size: 15px; color: #666; margin-bottom: 12px; }
+    .author-text .creds { font-size: 13px; color: #888; }
+
+    /* ===== FAQ ===== */
+    .faq { padding: 80px 0; background: #f0f4f8; }
+    .faq h2 { font-size: 32px; text-align: center; margin-bottom: 40px; }
+    .faq-item {
+      background: #fff;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      border: 1px solid #e9ecef;
+    }
+    .faq-item summary {
+      padding: 20px 24px;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-item summary::after { content: '+'; font-size: 24px; color: #3282b8; }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-item .answer { padding: 0 24px 20px; font-size: 15px; color: #555; line-height: 1.7; }
+
+    /* ===== FINAL CTA ===== */
+    .final-cta {
+      padding: 100px 0;
+      background: linear-gradient(135deg, #0f4c75 0%, #1b6fa8 100%);
+      color: #fff;
+      text-align: center;
+    }
+    .final-cta h2 { font-size: 36px; margin-bottom: 16px; }
+    .final-cta p { font-size: 18px; opacity: 0.9; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .final-cta .btn { background: #fff; color: #0f4c75; font-size: 20px; padding: 18px 50px; }
+    .final-cta .btn:hover { background: #f0f0f0; transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+    .final-cta .trust { font-size: 13px; opacity: 0.7; margin-top: 16px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #0a2e4a;
+      color: rgba(255,255,255,0.5);
+      padding: 40px 0;
+      text-align: center;
+      font-size: 13px;
+    }
+    .footer a { color: rgba(255,255,255,0.7); text-decoration: underline; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 28px; }
+      .hero .subtitle { font-size: 16px; }
+      .pain-grid, .who-grid, .testimonial-grid, .benefit-item, .author-box { grid-template-columns: 1fr; }
+      .section { padding: 60px 0; }
+      .hero { padding: 60px 0 50px; }
+      .final-cta h2 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero">
+    <div class="container">
+      <div class="badges">
+        <span class="badge badge-green">✓ Gratis</span>
+        <span class="badge badge-blue">✓ Para Latinoamérica 2026</span>
+        <span class="badge badge-orange">✓ +12,000 descargas</span>
+      </div>
+
+      <h1>5 Formas de Ganar<br>Independencia Económica 2026</h1>
+
+      <p class="subtitle">
+        En 90 días tendrás un plan realista, medible y accionable para dejar de sobrevivir y empezar a decidir con libertad financiera. Sin fórmulas mágicas. Sin "hazte rico rápido". Con sistemas que funcionan.
+      </p>
+
+      <div class="form-box">
+        <h3>📘 Descarga tu ejemplar gratis</h3>
+        <p>Recibe el ebook completo + kit de herramientas (plantillas, calculadoras, checklists)</p>
+        <form action="#" method="POST">
+          <input type="text" name="nombre" placeholder="Tu nombre" required>
+          <input type="email" name="email" placeholder="Tu mejor correo electrónico" required>
+          <button type="submit" class="btn btn-primary">🔥 Quiero mi ebook gratis</button>
+        </form>
+        <p class="trust">🔒 Tus datos están seguros. Sin spam. Puedes darte de baja en un clic.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAIN POINTS
+       ============================================================ -->
+  <section class="pain">
+    <div class="container">
+      <h2>¿Te suena familiar?</h2>
+      <p class="intro">Si al menos una de estas situaciones te describe, este ebook fue escrito para ti.</p>
+
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="icon">😰</div>
+          <h4>Vives de quincena en quincena</h4>
+          <p>El sueldo llega y desaparece en 15 días. No sabes a dónde se fue y ya estás contando los días para el próximo pago.</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">💳</div>
+          <h4>Las deudas de consumo te ahogan</h4>
+          <p>Tarjetas de crédito, préstamos personales, créditos rápidos. Pagas intereses del 30-50% y sientes que nunca vas a salir.</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">😟</div>
+          <h4>La inflación te gana siempre</h4>
+          <p>Cada mes necesitas más dinero para comprar lo mismo. Tu esfuerzo no rinde y la frustración crece.</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">😴</div>
+          <h4>Dependes de un solo ingreso</h4>
+          <p>Si mañana pierdes tu empleo, no tienes plan B. Esa incertidumbre te quita el sueño y te paraliza.</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">📱</div>
+          <h4>Ves a otros progresar y tú estancado</h4>
+          <p>Amigos comprando casa, viajando, invirtiendo. Tú sigues en el mismo lugar y no sabes por dónde empezar.</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">🧠</div>
+          <h4>No sabes por dónde empezar</h4>
+          <p>Hay tanta información contradictoria que terminas sin hacer nada. "Ya empiezo el lunes" se convirtió en tu frase favorita.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BENEFITS / QUÉ OBTIENES
+       ============================================================ -->
+  <section class="benefits">
+    <div class="container">
+      <h2>Lo que encontrarás dentro del ebook</h2>
+      <p class="intro">No es teoría aburrida. Es un manual de ejecución con ejemplos reales de personas en Latinoamérica que ya están en el camino.</p>
+
+      <div class="benefit-item">
+        <div class="benefit-num">1</div>
+        <div class="benefit-text">
+          <h4>Tu línea base financiera en 60 minutos</h4>
+          <p>Calcula tu patrimonio neto, flujo de caja, tasa de ahorro y nivel de estrés financiero con plantillas listas para usar. Sin excusas.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-num">2</div>
+        <div class="benefit-text">
+          <h4>El Sistema de los 6 Pilares (Ingresos → Gastos → Ahorro → Inversión → Protección → Crecimiento)</h4>
+          <p>Un framework operativo que integra todo lo que necesitas. No más consejos sueltos: ahora tienes un mapa completo.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-num">3</div>
+        <div class="benefit-text">
+          <h4>5 formas probadas para acelerar tu independencia</h4>
+          <p>Desde dominar tu flujo de caja hasta diseñar un estilo de vida alineado. Cada forma incluye ejemplos, métricas y ejercicios prácticos.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-num">4</div>
+        <div class="benefit-text">
+          <h4>Plan de 90 días paso a paso</h4>
+          <p>Semana a semana sabrás exactamente qué hacer. Con hitos, métricas y checklist. Como un GPS financiero personal.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-num">5</div>
+        <div class="benefit-text">
+          <h4>Kit de herramientas descargables</h4>
+          <p>Plantillas de flujo de caja, presupuesto 50/30/20, tracker de inversiones, calculadoras de independencia, checklists de protección y más. Todo gratis.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-num">6</div>
+        <div class="benefit-text">
+          <h4>Ejemplos reales de México, Colombia, Chile, Perú, Argentina y Ecuador</h4>
+          <p>Números reales, situaciones reales, soluciones reales. Nada de ejemplos gringos que no aplican a tu realidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CHAPTERS PREVIEW
+       ============================================================ -->
+  <section class="chapters">
+    <div class="container">
+      <h2>Las 8 secciones que transformarán tu relación con el dinero</h2>
+      <p class="intro">Cada capítulo termina con una tarea concreta de 24-48 horas. No lees y olvidas: lees y ejecutas.</p>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 1</div>
+        <h3>¿Qué significa "Independencia Económica" en 2026?</h3>
+        <p>Definiciones reales (no fantasiosas), el contexto que enfrentamos y por qué los atajos siempre fallan. Incluye el ejercicio de tu línea base financiera.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 2</div>
+        <h3>Tu Sistema Operativo: 6 Pilares + Plan de 90 días</h3>
+        <p>El framework Ingresos → Gastos → Ahorro → Inversión → Protección → Crecimiento. Las 4 métricas que importan y cómo priorizar sin agobiarte.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 3</div>
+        <h3>Domina tu flujo de caja y construye tu "base de libertad"</h3>
+        <p>Presupuesto 50/30/20 adaptado a LATAM, eliminación estratégica de deuda (bola de nieve vs. avalancha), fondo de emergencia inteligente y auditoría de 30 días.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 4</div>
+        <h3>Crea y escala ingresos adicionales (side hustles)</h3>
+        <p>10 ideas validadas para 2026, cómo encontrar tu ventaja monetizable, validación en 7-14 días sin gastar de más, y el caso real de Carlos que duplicó su ingreso en 90 días.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 5</div>
+        <h3>Invierte con criterio: activos que construyen independencia</h3>
+        <p>Renta fija, ETFs, dividendos, bienes raíces, cripto con límites. Cómo armar un portafolio simple según tu perfil y país. Errores costosos que debes evitar.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 6</div>
+        <h3>Optimiza tu estructura financiera</h3>
+        <p>Cuentas con propósito, deducciones fiscales básicas por país, seguros que realmente necesitas y checklist de protección para blindar tu patrimonio.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 7</div>
+        <h3>Diseña un estilo de vida alineado a tu independencia</h3>
+        <p>Cómo evitar la inflación de estilo de vida, calcula tu "número" de independencia con la regla del 4%, crea hábitos de revisión y escribe tu declaración personal.</p>
+      </div>
+
+      <div class="chapter-card">
+        <div class="num">CAPÍTULO 8</div>
+        <h3>Conclusión + Tu próximo paso en 48 horas</h3>
+        <p>Resumen de las 5 formas, secuencia recomendada de ejecución, y el plan de acción inmediato para que no cierres este ebook sin actuar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHO IS FOR / WHO IS NOT
+       ============================================================ -->
+  <section class="who">
+    <div class="container">
+      <h2>¿Este ebook es para ti?</h2>
+
+      <div class="who-grid">
+        <div class="who-box">
+          <h3>✅ SÍ es para ti si...</h3>
+          <ul>
+            <li>Tienes entre 22 y 45 años y vives en Latinoamérica</li>
+            <li>Generas ingresos estables pero sientes que el dinero se escapa</li>
+            <li>Quieres construir independencia con un sistema, no con suerte</li>
+            <li>Estás dispuesto a ejecutar, medir y ajustar en 90 días</li>
+            <li>Buscas ejemplos concretos, no teoría académica</li>
+            <li>Quieres proteger a tu familia y recuperar tranquilidad</li>
+          </ul>
+        </div>
+
+        <div class="who-box no">
+          <h3>🚫 NO es para ti si...</h3>
+          <ul>
+            <li>Buscas fórmulas mágicas o "hazte rico en 30 días"</li>
+            <li>No estás dispuesto a revisar gastos o automatizar ahorro</li>
+            <li>Crees que la independencia es solo motivación, sin métricas</li>
+            <li>Prefieres teoría densa sobre ejecución práctica</li>
+            <li>Esperas que alguien más haga el trabajo por ti</li>
+            <li>No te interesa construir a mediano plazo (horizonte 2026)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BONUSES
+       ============================================================ -->
+  <section class="bonuses">
+    <div class="container">
+      <h2>Y además, recibe estos bonos gratis al descargar</h2>
+      <p class="intro">Porque no queremos solo que leas. Queremos que ejecutes desde el día 1.</p>
+
+      <div class="bonus-item">
+        <div class="icon">📊</div>
+        <div>
+          <h4>Kit de Plantillas Editables <span class="value-free">GRATIS</span> <span class="value">$47 USD</span></h4>
+          <p>Flujo de caja, presupuesto 50/30/20, plan de 90 días, tracker de inversiones, validación de side hustle. Listas para usar en Excel/Google Sheets.</p>
+        </div>
+      </div>
+
+      <div class="bonus-item">
+        <div class="icon">🧮</div>
+        <div>
+          <h4>Calculadoras Automáticas <span class="value-free">GRATIS</span> <span class="value">$29 USD</span></h4>
+          <p>Tasa de ahorro, patrimonio neto, tiempo hasta independencia, capacidad de inversión mensual, tu "número" de libertad financiera.</p>
+        </div>
+      </div>
+
+      <div class="bonus-item">
+        <div class="icon">✅</div>
+        <div>
+          <h4>Checklists de Acción Rápida <span class="value-free">GRATIS</span> <span class="value">$19 USD</span></h4>
+          <p>Auditoría financiera 30 días, protección y seguros, optimización fiscal básica, lanzamiento de side hustle. Imprime y marca.</p>
+        </div>
+      </div>
+
+      <div class="bonus-item">
+        <div class="icon">📖</div>
+        <div>
+          <h4>Glosario Financiero + Bibliografía Confiable <span class="value-free">GRATIS</span> <span class="value">$15 USD</span></h4>
+          <p>Términos clave explicados en lenguaje simple + fuentes académicas y regulatorias para que nunca tomes decisiones a ciegas.</p>
+        </div>
+      </div>
+
+      <p class="text-center" style="margin-top: 30px; font-size: 20px; font-weight: 700; color: #0f4c75;">
+        Valor total de bonos: <span style="text-decoration: line-through; color: #999;">$110 USD</span> → <span class="highlight-green">$0 USD (tuyo gratis)</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+       ============================================================ -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>Lo que dicen quienes ya lo leyeron</h2>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Llevaba 3 años diciendo que iba a 'empezar a ahorrar'. Este ebook me hizo calcular mi línea base en una tarde y al mes siguiente ya tenía fondo de emergencia. El plan de 90 días es oro puro."</p>
+          <div class="author">
+            <div class="avatar">MR</div>
+            <div>
+              <div class="name">María R.</div>
+              <div class="role">Ciudad de México · Freelancer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"El capítulo de side hustles me cambió la vida. Validé mi idea en 10 días y en 3 meses ya generaba más que mi sueldo. No es magia, es el sistema que explica el ebook."</p>
+          <div class="author">
+            <div class="avatar">CL</div>
+            <div>
+              <div class="name">Carlos L.</div>
+              <div class="role">Santiago, Chile · Analista de datos</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Por fin alguien que habla en mi idioma y con mi realidad. Los ejemplos de deuda en Colombia, las plataformas de inversión para México, las deducciones fiscales de Perú... todo aplica."</p>
+          <div class="author">
+            <div class="avatar">AP</div>
+            <div>
+              <div class="name">Ana P.</div>
+              <div class="role">Bogotá, Colombia · Emprendedora</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Lo que más me gustó: no promete nada imposible. Dice 'esto es un sistema, no un milagro' y te da las herramientas. En 6 meses mi tasa de ahorro pasó del 8% al 32%."</p>
+          <div class="author">
+            <div class="avatar">JG</div>
+            <div>
+              <div class="name">Jorge G.</div>
+              <div class="role">Lima, Perú · Asalariado</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AUTHOR
+       ============================================================ -->
+  <section class="author">
+    <div class="container">
+      <div class="author-box">
+        <div class="author-img">TB</div>
+        <div class="author-text">
+          <h3>Sobre el autor</h3>
+          <p>Estratega financiero y educador con más de [X] años ayudando a personas en Latinoamérica a construir patrimonio real. Ha acompañado a más de [X] personas en su camino hacia la independencia económica a través de consultoría, cursos y comunidad.</p>
+          <p>Su enfoque: <strong>sistemas probados, ejemplos locales, cero promesas vacías.</strong> Cree que la libertad financiera no es un privilegio de pocos, sino una habilidad que se construye paso a paso.</p>
+          <div class="creds">
+            ✓ Autor bestseller en finanzas personales LATAM<br>
+            ✓ +[X] seguidores en redes · +[X] estudiantes formados<br>
+            ✓ Columnista en [Medio] · Speaker en [Evento]
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section class="faq">
+    <div class="container">
+      <h2>Preguntas frecuentes</h2>
+
+      <div class="faq-item">
+        <summary>¿Es realmente gratis? ¿Dónde está el truco?</summary>
+        <div class="answer">
+          Es 100% gratis. No hay letra chica, no hay cobro oculto, no te van a llamar 47 veces al día. El ebook es nuestra puerta de entrada: queremos que experimentes la calidad de nuestro contenido. Si te sirve, genial. Si quieres ir más rápido con acompañamiento, tendremos una oferta al final. Pero descargar y leer es completamente gratis, sin compromiso.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <summary>¿Aplica si vivo en [mi país]?</summary>
+        <div class="answer">
+          Sí. El ebook fue diseñado específicamente para Latinoamérica: México, Colombia, Perú, Chile, Argentina, Ecuador y más. Los ejemplos, plataformas de inversión, deducciones fiscales y estrategias de side hustle están adaptados a la realidad de cada país.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <summary>¿Necesito saber de finanzas para entenderlo?</summary>
+        <div class="answer">
+          No. El ebook asume que sabes lo básico (qué es una cuenta bancaria, qué es un sueldo) y construye desde ahí. Todo está explicado con ejemplos, analogías y lenguaje simple. Si entiendes un mensaje de WhatsApp, entiendes este ebook.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <summary>¿Cuánto tiempo necesito para ver resultados?</summary>
+        <div class="answer">
+          La línea base la calculas en 60 minutos. El plan de 90 días te da hitos semanales. Muchas personas reportan haber ahorrado su primer fondo de emergencia o lanzado su primer side hustle en el primer mes. La independencia total es un camino de 12-24 meses, pero la dirección cambia desde la primera semana.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <summary>¿Es asesoría financiera personalizada?</summary>
+        <div class="answer">
+          No. Es educación financiera de alta calidad con ejemplos y frameworks. No reemplaza a un asesor certificado de tu país. De hecho, en el capítulo 6 te recomendamos consultar profesionales para decisiones complejas. Lo que sí te damos es el conocimiento para tomar mejores decisiones y saber cuándo buscar ayuda experta.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <summary>¿Qué pasa si no me gusta?</summary>
+        <div class="answer">
+          Que no pasa nada. Es gratis. Pero si lo lees completo y haces al menos el 30% de los ejercicios, te garantizamos que algo va a cambiar. Hemos tenido menos del 2% de devoluciones en 3 años. Y esos 2% nos dijeron que no era su momento.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FINAL CTA
+       ============================================================ -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Tu independencia económica 2026 empieza con un clic.</h2>
+      <p>No mañana. No el lunes. No "cuando tenga más tiempo". Hoy. Con este ebook en tus manos y el kit de herramientas listo para usar.</p>
+
+      <a href="#form" class="btn">🔥 DESCARGAR MI EBOOK GRATIS + KIT DE HERRAMIENTAS</a>
+
+      <p class="trust">🔒 Más de 12,000 personas ya lo descargaron. Tus datos están protegidos. Sin spam. Cancela cuando quieras.</p>
+
+      <p style="margin-top: 30px; font-size: 14px; opacity: 0.7;">
+        También disponible en: 🇲🇽 🇨🇴 🇵🇪 🇨🇱 🇦🇷 🇪🇨 🇬🇹 🇭🇳 🇳🇮 🇵🇦 🇺🇾 🇻🇪 🇩🇴
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 [Tu Marca / Tu Nombre]. Todos los derechos reservados.</p>
+      <p style="margin-top: 8px;">
+        <a href="#">Política de Privacidad</a> · <a href="#">Términos de Uso</a> · <a href="#">Contacto</a>
+      </p>
+      <p style="margin-top: 12px; font-size: 12px;">
+        Este contenido es educativo y no constituye asesoría financiera personalizada. Toda inversión conlleva riesgos. Consulta a un profesional certificado en tu país.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
